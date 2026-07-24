@@ -43,6 +43,8 @@ dependencies:
   email_validator:
   another_flushbar:
   country_flags:
+  smooth_page_indicator: ^2.0.1
+  intl_phone_field: ^3.2.0
 
 dev_dependencies:
   flutter_test:

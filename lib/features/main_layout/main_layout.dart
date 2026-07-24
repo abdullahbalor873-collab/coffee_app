@@ -1,6 +1,7 @@
 import 'package:exercise_projects/Localization/l10n/app_localization.dart';
 import 'package:exercise_projects/core/widgets/drawer.dart';
 import 'package:flutter/material.dart';
+import 'package:exercise_projects/features/auth/favorites/screens/cart_screen.dart';
 
 class MainLayout extends StatefulWidget {
   const MainLayout({super.key});
@@ -10,7 +11,7 @@ class MainLayout extends StatefulWidget {
 }
 
 class _MainLayoutState extends State<MainLayout> {
-  List<Widget> screens = [Container(), Container(), Container()];
+  List<Widget> screens = [CartScreen(), Container(), Container()];
 
   int currentIndex = 0;
 
@@ -44,7 +45,10 @@ class _MainLayoutState extends State<MainLayout> {
           currentIndex: currentIndex,
           showSelectedLabels: true,
 
-          selectedLabelStyle: TextStyle(color: Colors.blue,fontWeight: FontWeight.bold),
+          selectedLabelStyle: TextStyle(
+            color: Colors.blue,
+            fontWeight: FontWeight.bold,
+          ),
 
           selectedIconTheme: IconThemeData(color: Colors.blue),
 

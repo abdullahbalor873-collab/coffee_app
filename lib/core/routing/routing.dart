@@ -1,16 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:exercise_projects/features/auth/favorites/screens/cart_screen.dart';
 
-import '../../features/auth/presentation/screens/login_screen.dart';
-import '../../features/auth/presentation/screens/register_screen.dart';
-import '../../features/main_layout/main_layout.dart';
+import 'package:exercise_projects/features/onboariding/presentation/screens/landing_screen.dart';
+import 'package:exercise_projects/features/auth/favorites/screens/login_screen.dart';
+import 'package:exercise_projects/features/auth/favorites/screens/register_screen.dart';
+import 'package:exercise_projects/features/main_layout/main_layout.dart';
 
-
-abstract class Routes
-{
+abstract class Routes {
   static const String mainLayout = "/mainLayout";
-
-  static const String landingPages = "/landing_page";
-
+  static const String landingPages = "/"; // جعلناها سلاش مباشرة لتطابق الـ initialRoute
   static const String homepage = "home_page";
 
   /// auth related
@@ -19,7 +17,7 @@ abstract class Routes
   static const String confirmAccount = "/auth/confirm_account";
   static const String forgetPassword = "/auth/forget_password";
   static const String resetPassword = "/auth/reset_password";
-
+  static const String cartScreen = "/cart/cart_screen";
 
   /// drawer items
   static const String aboutUs = "/aboutUs";
@@ -27,70 +25,50 @@ abstract class Routes
   static const String privacyPolicy = "/privacyPolicy";
   static const String socialMedia = "/socialMedia";
 
-
   static const String profile = "/user_profile";
-
-
   static const String notifications = "/notifications";
   static const String moreScreen = "/moreScreen";
   static const String favorites = "/favorites";
   static const String appUpdates = "/appUpdates";
-}
 
-bool isLoggedIn= false;
+  // تم إدخال المتغير والدالة داخل الكلاس لتعمل بشكل صحيح عند الاستدعاء
+  static bool isLoggedIn = false;
 
-Route<dynamic>? onGenerateRoute(RouteSettings settings) {
-
-
-  final args = settings.arguments as Map<String, dynamic>?;
-
-  switch (settings.name) {
-
-
-    case Routes.mainLayout:
-      return MaterialPageRoute(
-        builder: (_) => const MainLayout(),
-        settings: const RouteSettings(name: Routes.mainLayout),
+  static Route<dynamic>? onGenerateRoute(RouteSettings settings) {
+    switch (settings.name) {
+      case landingPages: // فحص السلاش الرئيسي لفتح الشاشات الثلاثة
+        return MaterialPageRoute(
+          builder: (_) => const LandingScreen(),
+          settings: const RouteSettings(name: landingPages),
+        );
+      case cartScreen:
+      return MaterialPageRoute(builder: (_)=>const CartScreen(),
+      settings: const RouteSettings(name:cartScreen), 
       );
+      case mainLayout:
+        return MaterialPageRoute(
+          builder: (_) => const MainLayout(),
+          settings: const RouteSettings(name: mainLayout),
+        );
 
+      case login:
+        return MaterialPageRoute(
+          builder: (_) => const LoginScreen(),
+          settings: const RouteSettings(name: login),
+        );
 
-    case Routes.login:
-      return MaterialPageRoute(
-        builder: (_) => const LoginScreen(),
-        settings: const RouteSettings(name: Routes.login),
-      );
+      case register:
+        return MaterialPageRoute(
+          builder: (_) => const RegisterScreen(),
+          settings: const RouteSettings(name: register),
+        );
 
-    case Routes.register:
-      return MaterialPageRoute(
-        builder: (_) => const RegisterScreen(),
-        settings: const RouteSettings(name: Routes.register),
-      );
-
-
-    // case Routes.profile:
-    //   if (!isLoggedIn) {
-    //     return MaterialPageRoute(
-    //       builder: (_) => const Scaffold(
-    //         body: Center(
-    //           child: Text("Please login first"),
-    //         ),
-    //       ),
-    //     );
-    //   }
-    //   else
-    //     {
-    //       final name = args?['name'] ?? "Tamkeen";
-    //       return MaterialPageRoute(
-    //         builder: (_) => ProfileScreen(username: name),
-    //         settings: const RouteSettings(name: Routes.profile),
-    //       );
-    //     }
-
-    default:
-      return MaterialPageRoute(
-        builder: (_) =>
-            const Scaffold(body: Center(child: Text("No route defined"))),
-        settings: const RouteSettings(name: 'undefined'),
-      );
+      default:
+        // إذا ضاع فلاتر يرجع لشاشة الـ Landing لمنع الشاشة الحمراء تماماً
+        return MaterialPageRoute(
+          builder: (_) => const LandingScreen(),
+          settings: const RouteSettings(name: landingPages),
+        );
+    }
   }
 }

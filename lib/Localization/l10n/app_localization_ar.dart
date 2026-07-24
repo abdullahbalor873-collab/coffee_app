@@ -15,7 +15,38 @@ class AppLocalizationsAr extends AppLocalizations {
   String get session => 'الجلسة';
 
   @override
-  String total(Object ammount, Object amount) {
-    return 'المجموع الخاص بك $amount ليرة';
-  }
+  String get loginTitle => 'تسجيل الدخول';
+
+  @override
+  String get userName => 'اسم المستخدم';
+
+  @override
+  String get phone => 'رقم الهاتف';
+
+  @override
+  String get password => 'كلمة المرور';
+
+  @override
+  String get loginButton => 'تسجيل الدخول';
+
+  @override
+  String get createAccountButton => 'إنشاء حساب';
+
+  @override
+  String get enterNameError => 'أدخل اسم المستخدم';
+
+  @override
+  String get capitalLetterError => 'يجب أن يبدأ الاسم بحرف كبير (Capital)';
+
+  @override
+  String get enterPasswordError => 'أدخل كلمة المرور';
+
+  @override
+  String get passwordLengthError => 'يجب ألا تقل كلمة المرور عن 8 أحرف';
+
+  @override
+  String get loginSuccessTitle => 'نجاح';
+
+  @override
+  String get loginSuccessMessage => 'تم تسجيل الدخول بنجاح';
 }

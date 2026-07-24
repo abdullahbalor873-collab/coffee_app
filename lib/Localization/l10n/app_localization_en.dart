@@ -15,7 +15,38 @@ class AppLocalizationsEn extends AppLocalizations {
   String get session => 'Session';
 
   @override
-  String total(Object ammount, Object amount) {
-    return 'Your Total is $ammount Dollars ';
-  }
+  String get loginTitle => 'Login';
+
+  @override
+  String get userName => 'User Name';
+
+  @override
+  String get phone => 'Phone';
+
+  @override
+  String get password => 'Password';
+
+  @override
+  String get loginButton => 'Login';
+
+  @override
+  String get createAccountButton => 'Create Account';
+
+  @override
+  String get enterNameError => 'Enter your Name';
+
+  @override
+  String get capitalLetterError => 'Name must start with a capital letter';
+
+  @override
+  String get enterPasswordError => 'Enter your Password';
+
+  @override
+  String get passwordLengthError => 'Password must be at least 8 characters';
+
+  @override
+  String get loginSuccessTitle => 'Success';
+
+  @override
+  String get loginSuccessMessage => 'Logged in successfully';
 }

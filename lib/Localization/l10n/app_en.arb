@@ -1,11 +1,16 @@
 {
-
-"chooseLanguage": "Choose Language",
-
-"session": "Session",
-
-"total":"Your Total is {ammount} Dollars "
-
-
-
+  "chooseLanguage":"Choose Language",
+  "session":"Session",
+  "loginTitle": "Login",
+  "userName": "User Name",
+  "phone": "Phone",
+  "password": "Password",
+  "loginButton": "Login",
+  "createAccountButton": "Create Account",
+  "enterNameError": "Enter your Name",
+  "capitalLetterError": "Name must start with a capital letter",
+  "enterPasswordError": "Enter your Password",
+  "passwordLengthError": "Password must be at least 8 characters",
+  "loginSuccessTitle": "Success",
+  "loginSuccessMessage": "Logged in successfully"
 }

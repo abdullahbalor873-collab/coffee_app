@@ -75,7 +75,7 @@ TextStyle bigHeaderTextStyle = TextStyle(color: appPrimaryColor, fontSize: 18 , 
 
 List<BoxShadow>? boxShadow =   [
   BoxShadow(
-    color: Colors.black.withOpacity(0.2),
+    color: Colors.black,
     blurRadius: 10,
     spreadRadius: 2,
     offset: const Offset(0, 6),

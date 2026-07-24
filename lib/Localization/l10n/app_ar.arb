@@ -1,6 +1,16 @@
 {
-
-"chooseLanguage": "اختر اللغة",
-"session": "الجلسة",
-"total":"المجموع الخاص بك {amount} ليرة"
+  "chooseLanguage":"اختر اللغة",
+  "session":"الجلسة",
+  "loginTitle": "تسجيل الدخول",
+  "userName": "اسم المستخدم",
+  "phone": "رقم الهاتف",
+  "password": "كلمة المرور",
+  "loginButton": "تسجيل الدخول",
+  "createAccountButton": "إنشاء حساب",
+  "enterNameError": "أدخل اسم المستخدم",
+  "capitalLetterError": "يجب أن يبدأ الاسم بحرف كبير (Capital)",
+  "enterPasswordError": "أدخل كلمة المرور",
+  "passwordLengthError": "يجب ألا تقل كلمة المرور عن 8 أحرف",
+  "loginSuccessTitle": "نجاح",
+  "loginSuccessMessage": "تم تسجيل الدخول بنجاح"
 }

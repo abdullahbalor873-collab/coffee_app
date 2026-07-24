@@ -110,11 +110,77 @@ abstract class AppLocalizations {
   /// **'Session'**
   String get session;
 
-  /// No description provided for @total.
+  /// No description provided for @loginTitle.
   ///
   /// In en, this message translates to:
-  /// **'Your Total is {ammount} Dollars '**
-  String total(Object ammount, Object amount);
+  /// **'Login'**
+  String get loginTitle;
+
+  /// No description provided for @userName.
+  ///
+  /// In en, this message translates to:
+  /// **'User Name'**
+  String get userName;
+
+  /// No description provided for @phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get phone;
+
+  /// No description provided for @password.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get password;
+
+  /// No description provided for @loginButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Login'**
+  String get loginButton;
+
+  /// No description provided for @createAccountButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Account'**
+  String get createAccountButton;
+
+  /// No description provided for @enterNameError.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your Name'**
+  String get enterNameError;
+
+  /// No description provided for @capitalLetterError.
+  ///
+  /// In en, this message translates to:
+  /// **'Name must start with a capital letter'**
+  String get capitalLetterError;
+
+  /// No description provided for @enterPasswordError.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your Password'**
+  String get enterPasswordError;
+
+  /// No description provided for @passwordLengthError.
+  ///
+  /// In en, this message translates to:
+  /// **'Password must be at least 8 characters'**
+  String get passwordLengthError;
+
+  /// No description provided for @loginSuccessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Success'**
+  String get loginSuccessTitle;
+
+  /// No description provided for @loginSuccessMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Logged in successfully'**
+  String get loginSuccessMessage;
 }
 
 class _AppLocalizationsDelegate
